@@ -1,0 +1,3 @@
+# Preâmbulo
+
+28DEDEZEMBRO DE1998 i
