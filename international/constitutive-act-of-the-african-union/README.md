@@ -1,0 +1,8 @@
+# Acto Constitutivo da União Africana
+
+Reference text: an international instrument named by the Constitution (Artigo 17(2): a República de Moçambique aceita, observa e aplica os princípios da Carta da Organização das Nações Unidas e da Carta da União Africana). It is not this state's own legislation; it is held here because the Constitution relies on it.
+
+- Instrument: Constitutive Act of the African Union, adopted by the Assembly of Heads of State and Government of the Organisation of African Unity at Lomé on 11 July 2000; in force 26 May 2001.
+- Text: the Portuguese text (one of the Act's authentic languages, Artigo 33) in the certified copy published by the African Union Commission, <https://au.int/sites/default/files/treaties/7758-treaty-0021_-_CONSTITUTIVE_ACT_OF_THE_AFRICAN_UNION_P.pdf> (page scan, 22 pages; sha256 `23e2be3ec58f6ad9f08706689742f8af5a61d19d3516648d299eef58e152a71b`), retrieved 2026-12-10, linked from <https://au.int/en/treaties/constitutive-act-african-union>.
+- Files: `preamble.md` (title, the list of signatory Heads of State and Government, the preamble), `art-001.md` to `art-033.md` (one per article, the article's heading as `##`, one paragraph per numbered or lettered item), `closing.md` (testimonium, place and date). The certification page of the copy and the page numbers are left out.
+- Check: transcribed from the scan with two independent OCR readings; 3,446 of 3,545 words agree with at least one reading; the rest (paragraph numbers one reading missed, words the readings ran together, capital letters with accents such as Á and Ó the readings dropped) were read from the page images. Reproduce the check: `python -X utf8 tools/constitution/au_act_check.py`.
