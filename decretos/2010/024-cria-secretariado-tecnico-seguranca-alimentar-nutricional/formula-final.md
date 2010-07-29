@@ -1,0 +1,4 @@
+# Fórmula final
+
+Aprovado pelo Conselho de Ministros, aos 22 de Junho de 2010.
+Publique-se. O Primeiro-Ministro, Aires Bonifácio Baptista Ali.
