@@ -1,0 +1,7 @@
+# Fórmula final
+
+Aprovado pelo Conselho de Ministros, aos 12 de Novembro de 2013.
+Publique-se.
+O Primeiro-Ministro, Alberto Clementino António Vaquina.
+
+4GIKOGFG#OQTVK\CÁÐGU
