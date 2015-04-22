@@ -1,0 +1,13 @@
+# Preâmbulo
+
+Aviso n.º 2/GBM/2015
+de 22 de Abril
+2 3URJUDPD GR *RYHUQR GHÀQH FRPR SULRULWiULD GH HQWUH várias acções, a prossecução da implantação de um sistema de pagamentos que assegure a integração dos terminais de pagamentos electrónicos das diversas instituições de crédito H VRFLHGDGH ÀQDQFHLUDV FRQMXJDGD FRP R IRUWDOHFLPHQWR GD
+
+FDSDFLWDomR LQVWLWXFLRQDO H SURÀVVLRQDOL]DomR GRV VHUYLoRV GH inspecção e supervisão sobre tais actividades, no âmbito da UHIRUPD GR VLVWHPD ÀQDQFHLUR PDLV FRQFUHWDPHQWH DR QtYHO GR 6LVWHPD 1DFLRQDO GH 3DJDPHQWRV
+Para o efeito, uma das primeiras acções desenvolvidas pelo Banco de Moçambique culminou com a criação da Sociedade Interbancária de Moçambique (SIMO), uma entidade vocacionada, entre outras actividades, à instalação, montagem e gestão de rede de pagamento de sistemas electrónicos, com D PLVVmR GH PDVVLÀFDU D XWLOL]DomR GRV PHLRV GH SDJDPHQWR electrónico no País.
+Aliada a essa acção, o Governo aprovou a Estratégia para o 'HVHQYROYLPHQWR GR 6HFWRU )LQDQFHLUR  TXH GHÀQH acções concretas orientadas para a promoção da inclusão ÀQDQFHLUD LQFOXLQGR R HVWDEHOHFLPHQWR GH LQIUDHVWUXWXUDV GH pagamento que assegurem a expansão de serviços e produtos ÀQDQFHLURV QR 3DtV H D VXD GLVSRQLELOL]DomR SDUD D UHDOL]DomR GH WUDQVDFo}HV ÀQDQFHLUDV SDUWLFXODUPHQWH QDV ]RQDV UXUDLV atribuindo ao Banco de Moçambique a sua operacionalização. 1R kPELWR GD LQFOXVmR ÀQDQFHLUD DV LQVWLWXLo}HV GH FUpGLWR H VRFLHGDGHV ÀQDQFHLUDV WrP TXH RIHUHFHU VHUYLoRV H SURGXWRV adequados às necessidades da maioria da população e a preços acessíveis.
+É neste contexto que, tendo em vista optimizar a utilização das infra-estruturas de pagamento, foi aprovado o Decreto n.º 30/2014, de 5 de Junho, que estabelece, entre outras matérias, a obrigatoriedade de os sistemas internos de gestão de operações GDV LQVWLWXLo}HV GH FUpGLWR H VRFLHGDGHV ÀQDQFHLUDV VH OLJDUHP à rede única, comum e partilhada de pagamentos electrónicos, de âmbito nacional. O mesmo diploma legal atribui ao Banco GH 0RoDPELTXH D FRPSHWrQFLD SDUD GHÀQLU RV WUkPLWHV H DV condições da referida ligação, incluindo os prazos de adequação UHODWLYDPHQWH jV LQVWLWXLo}HV GH FUpGLWR H VRFLHGDGHV ÀQDQFHLUDV já em actividade.
+Assim, havendo necessidade de assegurar a ligação dos sistemas internos de gestão de operações das instituições de crédito, VRFLHGDGHV ÀQDQFHLUDV H GRV SUHVWDGRUHV GH VHUYLoRV GH SDJDPHQWR j UHIHULGD 5HGH ÔQLFD 1DFLRQDO GH 3DJDPHQWRV (OHFWUyQLFRV DR abrigo do disposto no n.º 2 do artigo 7 do Regulamento da Lei das Instituições de Crédito e Sociedades Financeiras aprovado pelo Decreto n.º 56/2004, de 10 de Dezembro, com as alterações introduzidas pelo Decreto n.º 30/2014, de 5 de Junho, o Banco de Moçambique determina:
+CAPÍTULO I
+Disposições gerais
