@@ -1,0 +1,53 @@
+# Fórmula final
+
+Promulgada, aos 6 de Janeiro de 2017. Publique-se. O Presidente da República, Filipe Jacinto Nyusi.P
+Emblema
+AL DE INVESTIG
+CONSTITUIÇÃO DA REPÚBLICA
+
+ERVIÇO NACION
+
+AÇÃO CRIMINA
+
+L
+
+S
+
+AÇÃO CRIMINA
+
+Estandarte
+
+ERVIÇO NACION
+
+S
+
+AL DE INVESTIG
+CONSTITUIÇÃO DA REPÚBLICA
+AL DE INVESTIG
+CONSTITUIÇÃO DA REPÚBLICA
+
+L
+
+ERVIÇO NACION
+
+AÇÃO CRIMINA
+
+L
+
+S
+
+GAÇÃO CRIMIN
+
+AL
+
+Flamula
+
+AL DE INVESTI
+CONSTITUIÇÃO DA REPÚBLICA
+
+VIÇO NACION
+
+SER
+
+AL DE INVESTI
+CONSTITUIÇÃO DA REPÚBLICA
