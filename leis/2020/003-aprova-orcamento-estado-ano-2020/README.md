@@ -1,7 +1,7 @@
 # Lei n.º 3/2020 — Aprova o Orçamento do Estado para o ano de 2020
 
 - Publicação: Boletim da República n.º 76 de 2020-04-22
-- Entrada em vigor (data dos commits): 2020-04-22 (its own clause: "efeitos a partir de 1 de Janeiro de 2020."; published 2020-04-22)
+- Entrada em vigor (data dos commits): 2020-04-22 (its own clause: "entra em vigor na data da sua publicação e produz efeitos a partir de 1 de Janeiro de 2020."; published 2020-04-22)
 - Fonte: <https://www.parlamento.mz/wp-content/uploads/2022/02/OE-2020.pdf> (Assembleia da República; fonte oficial; texto: publisher PDF text layer)
 
 | Ficheiro | Disposição |
