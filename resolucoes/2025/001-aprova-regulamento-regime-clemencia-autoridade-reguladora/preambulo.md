@@ -1,0 +1,5 @@
+# Preâmbulo
+
+Resolução n.º 1/2025
+de 31 de Março
+Havendo necessidade de definir procedimentos específicos e requisitos para a aplicação do Regime de Clemência, mediante os quais os indivíduos, empresas ou agregados de empresas que exercem actividades económica no território nacional ou que nele pruduzem efeito podem beneficiar da redução de multas estabelecidas na Lei n.º 10/2013, de 11 de Abril, que estabelece o regime jurídico da concorrência nas actividades económicas (Lei da Concorrência), conforme previsto no artigo 26 do Regulamento da Lei da Concorrência, aprovado pelo Decreto n.º 97/2014, de 31 de Dezembro, de modo a incentivar a sua colaboração com a Autoridade Reguladora da Concorrência no âmbito de processos contravencionais, o Conselho de Administração da Autoridade Reguladora da Concorrência, nos termos da alínea c) do n.º 2 do artigo 6 do seu Estatuto Orgânico, aprovado pelo Decreto n.º 96/2021, de 31 de Dezembro, conjugado com o artigo 26 do Regulamento da Lei da Concorrência, delibera:
