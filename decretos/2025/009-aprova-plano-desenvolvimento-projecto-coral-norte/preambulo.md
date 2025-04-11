@@ -1,0 +1,5 @@
+# Preâmbulo
+
+Decreto n.º 9/2025
+de 11 de Abril
+Havendo necessidade de maximizar a produção do depósito Coral Eoceno 441, através da aprovação do Plano de Desenvolvimento do Projecto Coral Norte FLNG para permitir a construção de uma Infra-estrutura flutuante de processamento e liquefação de gás natural, para a produção de 3,55 Milhões de toneladas por ano (MTPA) de Gás Natural Liquefeito (“GNL”), instalação de poços e sistemas de produção submarino, armazenamento e o carregamento de GNL e Condensado, ao abrigo do Contrato de Concessão para a Pesquisa e Produção de Petróleo da Área 4 Offshore da Bacia do Rovuma (“CCPP”), aprovado pelo Decreto n.º 68/2006, de 26 de Dezembro, onde é Concessionária e Operadora a Mozambique Rovuma Venture – S.p.A., nos termos da alínea c), do número 2 do artigo 27 da Lei n.º 21/2014, de 18 de Agosto, Lei dos Petróleos, conjugado com o número 3 do artigo 8 do Decreto-Lei n.º 2/2014, de 2 de Dezembro, que estabelece o Regime Jurídico e Contratual Especial Aplicável aos Projectos de Gás Natural Liquefeito nas Áreas 1 e 4 da Bacia do Rovuma, o Conselho de Ministros decreta:
