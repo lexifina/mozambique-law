@@ -1,0 +1,4 @@
+# Preâmbulo
+
+Resolução n.̊ 2/2025 de 25 de Abril
+No âmbito do exercício das atribuições de promoção e defesa da concorrência da Autoridade Reguladora da Concorrência, abreviadamente designada ARC, com o objectivo de incentivar a realização e publicação de artigos académicos e científicos sobre a concorrência e regulação de mercados em Moçambique, estimulando, desta forma, a investigação científica nas áreas de Economia e do Direito da Concorrência, o Conselho de Administração da Autoridade Reguladora da Concorrência, nos termos do estabelecido no artigo 8 da Lei n.º 10/2013, de 11 de Abril (Lei da Concorrência), conjugado com alínea c) do n.º 2 do artigo 6 do Estatuto Orgânico da ARC, aprovado pelo Decreto n.º 96/2021, de 31 de Dezembro, e nos termos do previsto nas alíneas b) e c) do artigo 5, em estreita conjugação com a alínea a) do n.º 3 do artigo 6, ambos do citado Estatuto, delibera:
