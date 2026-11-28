@@ -42,7 +42,7 @@ Other counts:
 
 Each commit is dated at noon (Africa/Maputo) on the day the change took effect. The other dates, enacted and published, are trailers.
 
-When a law gives no date of its own, the default rule applies: Lei n.º 6/2006 (Boletim da República): os actos normativos entram em vigor no prazo neles fixado ou, na falta de fixação, 15 dias após a publicação. Each law here states its own commencement, which is used as given. https://www.inm.gov.mz
+When an act gives no date of its own and its text is complete and says nothing about commencement, the statutory default applies if it was published in the Boletim da República on or after 23 April 2003: Lei n.º 6/2003 (18 April), art. 1 n.º 1, "As leis aprovadas pela Assembleia da República e todos os demais diplomas legais entram em vigor quinze dias após a sua publicação em Boletim da República, salvo se neles se fixar outra data" (wording as quoted in Acórdão n.º 01/CC/2013 of the Conselho Constitucional); the commit says so in `In-force-basis:`. Earlier silent acts stay held. Each law that states its own commencement is dated by it.
 
 ## How the history is built
 
