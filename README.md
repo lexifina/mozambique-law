@@ -66,7 +66,7 @@ A primeira versão da Constituição é atribuída à Constituição tal como ap
 
 - **A revisão de 2023 do n.º 3 do artigo 311** (eleições distritais; aprovada em 3 de agosto de 2023, promulgada em 4 de agosto de 2023): não foi encontrado o número da lei, o número do Boletim da República nem uma cópia com camada de texto, pelo que `constituicao/art-311.md` continua a dizer "têm lugar no ano de 2024", o que já não é o direito em vigor.
 - **Alterações posteriores aos dois códigos.** O Código Comercial e a Lei do Trabalho são os textos tal como aprovados; nenhuma alteração está aplicada.
-- **Os atos ainda não recolhidos**: os que só existem em digitalizações sem camada de texto (não fazemos OCR), os que não têm norma de entrada em vigor datável e o Código Civil (não há texto moçambicano consolidado com camada de texto); a lista está em STRUCTURE.md.
+- **Os atos ainda não recolhidos**: os que só existem em digitalizações sem camada de texto (não fazemos OCR), os que não têm norma de entrada em vigor datável e os Códigos de Processo Civil e de Processo Penal; o Código Civil de 1966, tornado extensivo a Moçambique em 1968 (`codigos/codigo-civil-1966/`, lido por OCR a partir da digitalização do Diário do Governo; as alterações posteriores, salvo a Lei das Sucessões e a Lei da Família, não estão aplicadas); a lista está em STRUCTURE.md.
 - **Epígrafes e fórmulas.** As epígrafes dos títulos, capítulos e secções e as fórmulas finais de aprovação e assinatura não são ficheiros; cada ficheiro de artigo começa com o seu número e epígrafe.
 - **Textos publicados apenas como digitalizações**, como a republicação oficial de 2018 (Boletim da República, I Série n.º 115, 2.º suplemento); a Lei n.º 26/2007, de uma página, é a única digitalização lida.
 
