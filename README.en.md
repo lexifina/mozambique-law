@@ -66,7 +66,7 @@ The first version of the Constitution is credited to the Constitution as approve
 
 - **The 2023 revision of Article 311(3)** (district elections; approved 3 August 2023, promulgated 4 August 2023): no law number, Boletim da República issue or copy with a text layer was found, so `constituicao/art-311.md` still reads "têm lugar no ano de 2024", which is no longer the law.
 - **Later amendments to the two codes.** The Código Comercial and the Lei do Trabalho are the texts as enacted; no amendment is applied.
-- **Acts not yet collected**: those published only as scans without a text layer (we do no OCR), those with no datable entry-into-force clause, and the Código Civil (no consolidated Mozambican text with a text layer); see STRUCTURE.md.
+- **Acts not yet collected**: those published only as scans without a text layer (we do no OCR), those with no datable entry-into-force clause, and the Código de Processo Civil and Código de Processo Penal; the Código Civil of 1966 as extended to Mozambique in 1968 (`codigos/codigo-civil-1966/`, read by OCR from the Diário do Governo scan; later amendments, other than the Lei das Sucessões and the Lei da Família, are not applied); see STRUCTURE.md.
 - **Headings and formulas.** Title, chapter and section headings and the closing approval and signature formulas are not files; each article file starts with its number and heading.
 - **Texts published only as scans**, such as the official republication of 2018 (Boletim da República, I Série n.º 115, 2.º suplemento); the one-page Lei n.º 26/2007 is the only scan read.
 
