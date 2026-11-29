@@ -18,7 +18,7 @@ diploma sem artigos fica em `texto.md`. Nenhuma pasta tem mais de 1.000 entradas
 
 Each act is one commit, as published, dated 12:00 Africa/Maputo on the day it took effect, repeated in its
 `In-force:` trailer; `In-force-basis:` quotes the act's own entry-into-force clause, counted from the Boletim da
-República date (`Published:`). Acts with no such clause, or one that cannot be dated, are held, not guessed. Acts in
+República date (`Published:`). Acts with no such clause take the statutory default where it can be sourced (Lei n.º 6/2003 art. 1 n.º 1: 15 days after publication, for complete acts published from 23 April 2003; `In-force-basis:` says `default (no own clause; …)`); earlier ones, and any act that cannot be dated, are held, not guessed. Acts in
 force before 1970 are stamped 1970-01-01, with the real day in the subject and the `In-force:` trailer. No date in
 this repository is the day we downloaded anything.
 
@@ -31,4 +31,4 @@ Text read from a scan's own OCR layer carries `Text-source: publisher OCR` (we d
 
 ## Agora / Now
 
-655 acts from the runner: 500 secondary copies, 114 with the publisher's own OCR layer.
+731 acts from the runner: 570 secondary copies, 155 with the publisher's own OCR layer.
