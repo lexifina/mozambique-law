@@ -323,7 +323,7 @@ def build() -> tuple[dict, dict, dict, dict]:
         'The official republication of 2018 (BR I Série n.º 115, 2.º suplemento, 12 Jun 2018) was found only as a '
         'scan with an automatic OCR layer (FAOLEX), so it is not used.',
     ]
-    ai = ['Claude Code with Claude Opus 5.5 (claude-opus-5-5) wrote Lexifina\'s code and chose the sources. '
+    ai = ['An AI model wrote Lexifina\'s code and chose the sources. '
           'No model wrote or altered legal text, and no model runs at build time.']
     corpus = {'country': country, 'sources': sources, 'laws': {}, 'acts': [], 'applies': [],
               'decisions': decisions_common, 'ai_use': ai}

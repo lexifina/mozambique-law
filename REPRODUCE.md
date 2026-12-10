@@ -84,14 +84,14 @@ No second build of this corpus has been compared yet.
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The scripts that read the sources and build this repository were written by an AI model under Lexifina's direction.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
-- Claude Code with Claude Opus 5.5 (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model wrote or altered legal text, and no model runs at build time.
+- An AI model wrote Lexifina's code and chose the sources. No model wrote or altered legal text, and no model runs at build time.
 - GPT-6 selected the official source, wrote extraction and verification code, and compared the OCR output with the full-page scan. No model-generated legal wording is used.
 
 ## Laws, decrees and other acts (runner, from 2026-11-27)
